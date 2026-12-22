@@ -1,0 +1,67 @@
+  :root {
+    --bg: #faf8f5; --panel: #ffffff; --ink: #1f2328; --muted: #646b73; --line: #e4e0da;
+    --accent: #9a4a1c; --accent-soft: #f6e9df; --warn: #a3122a; --warn-soft: #fbe7ea;
+    --ok: #1f6b45; --ok-soft: #e2f2e9; --info-soft: #e8eef8; --info: #26508f;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 15px/1.5 "Segoe UI", system-ui, -apple-system, sans-serif; }
+  header { background: var(--panel); border-bottom: 1px solid var(--line); padding: 14px 28px;
+           display: flex; align-items: baseline; gap: 18px; }
+  header a.brand { font-weight: 700; font-size: 18px; color: var(--accent); text-decoration: none; }
+  header .meta { color: var(--muted); font-size: 13px; }
+  main { padding: 20px 28px 60px; max-width: 1280px; margin: 0 auto; }
+  a { color: var(--info); }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  h2 { font-size: 16px; margin: 28px 0 10px; text-transform: uppercase; letter-spacing: .04em;
+       color: var(--muted); }
+  .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 16px 18px; }
+  table { width: 100%; border-collapse: collapse; background: var(--panel); border: 1px solid var(--line);
+          border-radius: 8px; overflow: hidden; }
+  th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted);
+       background: #f3f0eb; }
+  tr:last-child td { border-bottom: 0; }
+  tr.tracked td { background: #fffaf3; }
+  .num { font-weight: 600; white-space: nowrap; }
+  .muted { color: var(--muted); }
+  .small { font-size: 13px; }
+  .tag { display: inline-block; font-size: 12px; font-weight: 600; padding: 1px 8px; border-radius: 10px;
+         margin: 0 4px 3px 0; white-space: nowrap; }
+  .tag.bureau { background: var(--accent-soft); color: var(--accent); }
+  .tag.earmark { background: var(--warn-soft); color: var(--warn); }
+  .tag.striker { background: #2b2b2b; color: #fff; }
+  .tag.tracked { background: var(--ok-soft); color: var(--ok); }
+  .tag.status { background: var(--info-soft); color: var(--info); }
+  .tag.kw { background: #eee; color: #555; font-weight: 500; }
+  form.inline { display: inline; margin: 0; }
+  button { font: inherit; font-size: 13px; padding: 4px 12px; border-radius: 6px; cursor: pointer;
+           border: 1px solid var(--line); background: var(--panel); color: var(--ink); }
+  button.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+  button:hover { filter: brightness(.95); }
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 12px 0 16px; }
+  .filters input, .filters select { font: inherit; font-size: 14px; padding: 5px 8px; border-radius: 6px;
+                                     border: 1px solid var(--line); background: var(--panel); }
+  .filters input[type=search] { min-width: 260px; }
+  .stats { display: flex; gap: 22px; color: var(--muted); font-size: 14px; }
+  .stats b { color: var(--ink); }
+  .grid { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 20px; }
+  @media (max-width: 900px) { .grid { grid-template-columns: 1fr; } }
+  .reason { margin: 6px 0 12px; }
+  ul.clean { margin: 0; padding-left: 18px; }
+  pre.text, pre.diff { white-space: pre-wrap; font: 13px/1.5 Consolas, monospace; background: #fbfbfa;
+                       border: 1px solid var(--line); border-radius: 8px; padding: 12px; max-height: 480px;
+                       overflow: auto; }
+  .deadline { background: var(--warn-soft); border: 1px solid var(--line); border-radius: 8px; padding: 10px 14px; margin: 10px 0; }
+  .deadline.urgent, .tag.deadline-tag.urgent { background: #fbe0e0; color: #8a1c1c; }
+  .tag.deadline-tag { background: var(--warn-soft); color: var(--warn); margin-top: 4px; }
+  .textlinks { margin: 4px 0 10px; }
+  .textlinks .primarylink { font-weight: 600; }
+  .panel.change { margin-bottom: 12px; }
+  details summary { cursor: pointer; margin: 8px 0; }
+  pre.diff .add { background: #e6f4ea; display: block; }
+  pre.diff .del { background: #fbe9eb; display: block; }
+  .events li { margin-bottom: 4px; }
+  .notice { background: var(--info-soft); border: 1px solid #cfdaee; padding: 10px 14px; border-radius: 8px;
+            margin-bottom: 14px; font-size: 14px; }
+  .error { color: var(--warn); }
